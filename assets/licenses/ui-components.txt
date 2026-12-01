@@ -87,6 +87,7 @@ Paper resource favicons (original site artwork):
 CVF Open Access: https://openaccess.thecvf.com/favicon.ico
 ACL Anthology: https://aclanthology.org/aclicon.ico
 Hugging Face: https://huggingface.co/favicon.ico
+Google DeepMind: https://storage.googleapis.com/gdm-deepmind-com-prod-public/icons/google_deepmind_2x_96dp.png
 VIRAL: https://cvlab-kaist.github.io/VIRAL/images/viral_robot.png
 AnyGPT: https://junzhan2000.github.io/AnyGPT.github.io/static/images/logo.png
 UniReal: https://xavierchen34.github.io/UniReal-Page/static/images/logo.png

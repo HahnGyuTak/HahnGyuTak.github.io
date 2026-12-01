@@ -12,6 +12,9 @@ aclanthology.org:
 huggingface.co:
   kind: hugging-face
   favicon: true
+deepmind.google:
+  kind: deepmind
+  favicon: true
 cvlab-kaist.github.io/VIRAL:
   kind: viral
   favicon: true
